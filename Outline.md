@@ -135,3 +135,14 @@ Set your HEARTHSTONE in Gadgetzan then complete remaining wastewater quests and 
 
 Set our HEARTHSTONE at Aerie Peak, complete all of the troll quests in western Hinterlands. Once you are level 45, HEARTHSTONE, then fly south to Booty Bay.
 
+## 45.5-45.5 Stranglethorn Vale
+
+Set your HEARTHSTONE in Booty Bay and complete any leftover higher level or elite quests in southern STV, HEARTHSTONE, then fly to Thelsamar in Loch Modan. Run south into Badlands, run west through Badlands, then run west into Searing Gorge through the mountain pass in the western mountain range. Continue west until you arrive in Thorium Point.
+
+## 45.5-47 Searing Gorge
+
+Complete quests in all of Searing Gorge until you are level 47, then fly to the Nethergarde Keep in the Blasted Lands.
+
+## 47-48 Blasted Lands
+
+Set your HEARTHSTONE at Nethergarde Keep then head west and complete all killing / gathering quests throughout the Blasted Lands until you are level 48. HEARTHSTONE, fly to Booty Bay, take the boat to Ratchet, then fly to Feathermoon Stronghold in Feralas.
